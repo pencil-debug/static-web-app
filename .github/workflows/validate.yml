@@ -9,7 +9,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
+      - name: Install HTML validator
+        run: |
+          pip install html5validator
+
       - name: Validate HTML
-        uses: Cyb3r-Jak3/html5validator-action@main
-        with:
-          root: .
+        run: |
+          html5validator --root .
