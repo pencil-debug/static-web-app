@@ -10,6 +10,4 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Validate HTML
-        uses: wjdp/html-validate-action@v1
-        with:
-          files: '**/*.html'
+        uses: Cyb3r-Jak3/html5validator-action@v1
