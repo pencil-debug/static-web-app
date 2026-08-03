@@ -1,4 +1,4 @@
-name HTML validation
+name: HTML validation
 on:
   push:
     branches:
