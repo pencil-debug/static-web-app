@@ -16,7 +16,7 @@ pipeline{
         }
 
         stage('Push Docker Image') {
-            steps {
+            steps { 
                 withCredentials([
                     usernamePassword(
                         credentialsId: 'dockerhub-creds',
@@ -27,9 +27,9 @@ pipeline{
                     sh '''
                     echo $DOCKER_PASS | docker login -u $DOCKER_USER --password-stdin
 
-                    docker tag static-web:v1 $DOCKER_USER/static-web:v1
+                    docker tag static-web-app:v1 $DOCKER_USER/static-web-app:v1
 
-                    docker push $DOCKER_USER/static-web:v1
+                    docker push $DOCKER_USER/static-web-app:v1
                     '''
                 }
             }

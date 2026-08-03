@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: boxofpencil/static-web:v1
+        image: boxofpencil/static-web-app:v1
 
         ports:
         - containerPort: 80
