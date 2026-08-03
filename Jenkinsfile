@@ -4,15 +4,6 @@ pipeline{
 
     stages{
 
-        stage('checkout'){
-
-            steps{
-
-                git 'https://github.com/pencil-debug/static-web-app.git'
-
-            }
-
-        }
 
         stage('Build docker image'){
 
