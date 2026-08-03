@@ -10,4 +10,6 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       - name: Validate HTML
-        uses: Cyb3r-Jak3/html5validator-action@v1
+        uses: Cyb3r-Jak3/html5validator-action@main
+        with:
+          root: .
